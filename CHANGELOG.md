@@ -1,5 +1,14 @@
 # @cryptoapis-io/mcp-address-history
 
+## 0.5.1
+
+### Patch Changes
+
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+  - @cryptoapis-io/mcp-shared@0.6.0
+
 ## 0.5.0
 
 ### Minor Changes
@@ -36,7 +45,7 @@
 
 ### Patch Changes
 
-- eade12a: Reject action+blockchain combinations that aren't actually supported by that action, instead of only failing at the API (BL-0165 item 3).
+- eade12a: Reject action+blockchain combinations that aren't actually supported by that action, instead of only failing at the API.
 
   `evm_address_history`'s `get-statistics` and `list-transactions-by-timestamp` actions only support ethereum/ethereum-classic per the spec (not the full 5-chain union used by `list-transactions`/`list-token-transfers`/etc.), and their network enums are narrower too (no testnet/amoy/nile, which belong to bsc/polygon/tron). `utxo_address_history`'s `get-statistics` and `list-transactions-by-timestamp` similarly only support bitcoin/bitcoin-cash, not the full 6-chain UTXO union.
 
